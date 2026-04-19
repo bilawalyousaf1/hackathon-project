@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - HelpHub AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="[https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap)" rel="stylesheet">
+</head>
+<body class="bg-gradient-mesh">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container" onclick="window.location='index.html'">
+                <div class="logo-box">H</div>
+                <span class="logo-text">HelpHub AI</span>
+            </div>
+            <div class="nav-links-right">
+                <a href="index.html" class="nav-pill-link">Dashboard</a>
+                <a href="explore.html" class="nav-pill-link">Explore</a>
+                <a href="leaderboard.html" class="nav-pill active">Leaderboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Leaderboard Banner -->
+        <header class="explore-banner">
+            <span class="eyebrow-light uppercase">LEADERBOARD</span>
+            <h1 class="banner-title">Recognize the people who keep the community moving.</h1>
+            <p class="banner-desc">Trust score, contribution count, and badges create visible momentum for reliable helpers.</p>
+        </header>
+
+        <div class="explore-layout">
+            <!-- Rankings Sidebar (Left) -->
+            <section class="rankings-section">
+                <div class="grid-cell filter-card">
+                    <span class="eyebrow">TOP HELPERS</span>
+                    <h2 class="filter-title" style="margin-bottom: 2rem;">Rankings</h2>
+
+                    <div class="rank-list">
+                        <!-- Rank 1 -->
+                        <div class="rank-item">
+                            <div class="rank-user">
+                                <div class="avatar av-green">AK</div>
+                                <div class="user-details">
+                                    <div class="user-name">#1 Ayesha Khan</div>
+                                    <div class="user-skills">Figma, UI/UX, HTML/CSS</div>
+                                </div>
+                            </div>
+                            <div class="rank-stats">
+                                <div class="stat-percent">92%</div>
+                                <div class="stat-label">31 contributions</div>
+                            </div>
+                        </div>
+
+                        <!-- Rank 2 -->
+                        <div class="rank-item">
+                            <div class="rank-user">
+                                <div class="avatar av-dark">HA</div>
+                                <div class="user-details">
+                                    <div class="user-name">#2 Hassan Ali</div>
+                                    <div class="user-skills">JavaScript, React, Git/GitHub</div>
+                                </div>
+                            </div>
+                            <div class="rank-stats">
+                                <div class="stat-percent">88%</div>
+                                <div class="stat-label">24 contributions</div>
+                            </div>
+                        </div>
+
+                        <!-- Rank 3 -->
+                        <div class="rank-item">
+                            <div class="rank-user">
+                                <div class="avatar av-orange">SN</div>
+                                <div class="user-details">
+                                    <div class="user-name">#3 Sara Noor</div>
+                                    <div class="user-skills">Python, Data Analysis</div>
+                                </div>
+                            </div>
+                            <div class="rank-stats">
+                                <div class="stat-percent">74%</div>
+                                <div class="stat-label">11 contributions</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Badge System (Right) -->
+            <section class="badge-section">
+                <div class="grid-cell filter-card" style="height: 100%;">
+                    <span class="eyebrow">BADGE SYSTEM</span>
+                    <h2 class="filter-title" style="margin-bottom: 2rem;">Trust and achievement</h2>
+
+                    <div class="badge-list">
+                        <!-- User 1 -->
+                        <div class="badge-card">
+                            <div class="badge-header">
+                                <div class="user-name">Ayesha Khan</div>
+                                <div class="badge-titles">Design Ally • Fast Responder • Top Mentor</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- User 2 -->
+                        <div class="badge-card">
+                            <div class="badge-header">
+                                <div class="user-name">Hassan Ali</div>
+                                <div class="badge-titles">Code Rescuer • Bug Hunter</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" style="width: 75%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- User 3 -->
+                        <div class="badge-card">
+                            <div class="badge-header">
+                                <div class="user-name">Sara Noor</div>
+                                <div class="badge-titles">Community Voice</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.mjs"></script>
+</body>
+</html>
